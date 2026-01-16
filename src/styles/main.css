@@ -1,0 +1,241 @@
+/* ===================== GLOBAL ===================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  background: linear-gradient(135deg, #53d9e3 0%, #020617 40%, #020617 100%);
+  color: #e5e7eb;
+}
+
+/* ===================== APP ===================== */
+.app {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #38bdf8;
+  margin-bottom: 32px;
+  font-size: 55px; /* Main heading */
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* ===================== FORM ===================== */
+.form {
+  background: #020617;
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid rgba(56, 189, 248, 0.08);
+  box-shadow: 0 0 35px rgba(56, 189, 248, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: box-shadow 0.25s ease;
+}
+
+.form:hover {
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.18);
+}
+
+input[type="file"] {
+  color: #e5e7eb;
+}
+
+textarea {
+  width: 100%;
+  min-height: 140px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  resize: vertical;
+  font-size: 14px;
+  background: #f8fafc;
+  color: #020617;
+}
+
+/* ===================== JOB DESCRIPTION ===================== */
+.jd-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.jd-wrapper textarea {
+  margin-bottom: 6px;
+}
+
+.delete-btn {
+  align-self: flex-end;
+  background: transparent;
+  color: #ef4444;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.delete-btn:hover {
+  text-decoration: underline;
+}
+
+/* ===================== BUTTONS ===================== */
+button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+/* Submit button */
+button[type="submit"] {
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #020617;
+}
+
+button[type="submit"]:hover {
+  box-shadow: 0 10px 28px rgba(56, 189, 248, 0.45);
+}
+
+/* Add JD button */
+button[type="button"] {
+  background: transparent;
+  color: #38bdf8;
+  border: 1px dashed #38bdf8;
+}
+
+button[type="button"]:hover {
+  background: rgba(56, 189, 248, 0.12);
+}
+
+/* ===================== RESULT CARD ===================== */
+.result-card {
+  margin-top: 36px;
+  background: #020617;
+  padding: 25px;
+  border-radius: 18px;
+  border: 1px solid rgba(56, 189, 248, 0.08);
+  box-shadow: 0 0 35px rgba(56, 189, 248, 0.15);
+  transition: box-shadow 0.25s ease;
+}
+
+.result-card:hover {
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.18);
+}
+
+.result-card h2 {
+  margin-top: 0;
+  margin-bottom: 6px;
+  font-size: 20px;
+}
+
+/* ===================== SCORE LABEL ===================== */
+.score-label {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* ===================== PROGRESS BAR ===================== */
+.progress-container {
+  width: 100%;
+  background: #0f172a;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 15px 0 30px;
+}
+
+.progress-bar {
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  padding: 10px;
+  text-align: right;
+  font-weight: bold;
+  color: #020617;
+  border-radius: 20px;
+  transition: width 0.6s ease;
+}
+
+/* ===================== SKILLS ===================== */
+.skills-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin-top: 22px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12.5px;
+  font-weight: 500;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.skill:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.skill.matched {
+  background: #22c55e;
+  color: #020617;
+}
+
+.skill.missing {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+/* ===================== TIPS ===================== */
+.tips {
+  margin-top: 26px;
+  background: #0f172a;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.tips h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.tips ul {
+  padding-left: 18px;
+}
+
+.tips li {
+  margin-bottom: 8px;
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 700px) {
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
